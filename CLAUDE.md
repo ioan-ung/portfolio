@@ -34,7 +34,7 @@ violate them constantly)
 
 - No pure white; text is `#e6e9ef`.
 - No drop shadows; depth = 1px `#1f2530` border + surface contrast.
-- No gradient-filled pill buttons; the cyan→violet gradient appears at most
+- No gradient-filled pill buttons; the magenta→violet gradient appears at most
   once per page, as a thin border/glow or the hero cursor.
 - Motion is functional only; any ambient effect must be hero-scoped, subtle,
   and disabled under `prefers-reduced-motion`.

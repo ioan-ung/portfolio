@@ -9,7 +9,7 @@
 import { useRef, useEffect } from "react";
 
 const GRID_LINE = "rgba(230, 233, 239, 0.04)"; // text-primary at 4%
-const GLOW_COLORS = ["#3ee6d9", "#7c5cff"]; // accent cyan + accent violet
+const GLOW_COLORS = ["#e63ee0", "#9d4dff"]; // accent magenta + accent violet
 const GRID_SIZE = 48;
 const GLOW_COUNT = 3;
 

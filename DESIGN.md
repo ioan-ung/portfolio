@@ -4,12 +4,12 @@ Adapted from: AutomataCoin (Dribbble crypto UI) — deep-space gradient palette 
 glowing-card language, translated from illustrated crypto-marketing into a
 restrained, technical/terminal register fit for an engineering portfolio.
 
-**What was kept:** near-black background, the cyan→violet glow as a single
+**What was kept:** near-black background, the magenta→violet glow as a single
 accent, luminous card borders, generous dark negative space.
 **What was dropped:** 3D coin/crystal illustrations, rounded friendly icon
 badges, decorative gradient buttons everywhere, playful sans display type.
 A recruiter reading a systems-engineering portfolio should feel "console,"
-not "product launch."
+not "product launch" — just a console with more color in the accent range.
 
 ---
 
@@ -17,17 +17,17 @@ not "product launch."
 
 | Role | Hex | Use |
 |---|---|---|
-| Background | `#0a0d12` | Page background — near-black, faint blue undertone |
-| Surface | `#12161d` | Cards, code blocks, nav bar |
-| Border | `#1f2530` | Hairline borders on cards/dividers (1px, never shadows) |
+| Background | `#0b0710` | Page background — near-black, purple undertone |
+| Surface | `#160f20` | Cards, code blocks, nav bar |
+| Border | `#2b1f3a` | Hairline borders on cards/dividers (1px, never shadows) |
 | Text primary | `#e6e9ef` | Headings, body |
-| Text secondary | `#8b93a1` | Meta text: dates, stack tags, captions |
-| Accent — cyan | `#3ee6d9` | Primary accent: links, active states, prompt cursor |
-| Accent — violet | `#7c5cff` | Secondary accent: gradient partner, hover glow |
+| Text secondary | `#a294b3` | Meta text: dates, stack tags, captions |
+| Accent — magenta | `#e63ee0` | Primary accent: links, active states, prompt cursor |
+| Accent — violet | `#9d4dff` | Secondary accent: gradient partner, hover glow |
 | Signal — green | `#4ade80` | "Live," build-passing, status-ok only — never decorative |
 
 Accent gradient (signature element, used sparingly — one per page, not per card):
-`linear-gradient(135deg, #3ee6d9 0%, #7c5cff 100%)` — reserved for the hero
+`linear-gradient(135deg, #e63ee0 0%, #9d4dff 100%)` — reserved for the hero
 underline/cursor and the primary CTA border-glow. Not the button fill.
 
 **Don't:** no pure white (`#ffffff`) — use `#e6e9ef`. No drop shadows anywhere;
@@ -56,14 +56,14 @@ meta `13px/1.4`, all in the mono/Inter pairing above.
 - Section rhythm: consistent `96px` vertical gap between sections, `24px`
   internal card padding — evenly spaced, no oversized hero-to-content jump.
 - Hero signature: a single terminal-prompt line above the H1 (e.g.
-  `ioan@tuiasi:~$ whoami`) with a blinking cyan cursor block — this is the
+  `ioan@tuiasi:~$ whoami`) with a blinking magenta cursor block — this is the
   "one accessory" borrowed from AutomataCoin's glow, kept to one instance.
 
 ## Components
 
-- **Primary button:** transparent fill, `1px solid` border in accent-cyan,
-  text in accent-cyan, background fades to a 10%-opacity cyan on hover. No
-  gradient fill, no pill radius — `border-radius: 4px`.
+- **Primary button:** transparent fill, `1px solid` border in accent-magenta,
+  text in accent-magenta, background fades to a 10%-opacity magenta on hover.
+  No gradient fill, no pill radius — `border-radius: 4px`.
 - **Project card:** surface background, hairline border, mono meta line
   (`{{gh:language}} · updated {{gh:updated_at}}`) styled like a git status
   line, not a badge/pill.
