@@ -1,9 +1,8 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { getRepo } from "@/lib/github";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata = {
   title:
     "Claudiu — AI Assistant on the Claude API (Node.js + PostgreSQL) | Ioan Ungureanu",
   description:

@@ -14,7 +14,7 @@ const GRID_SIZE = 48;
 const GLOW_COUNT = 3;
 
 export default function HeroGridGlow() {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const canvasRef = useRef(null);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -32,7 +32,7 @@ export default function HeroGridGlow() {
 
     let frameId = 0;
 
-    const snap = (v: number) => Math.floor(v / GRID_SIZE) * GRID_SIZE;
+    const snap = (v) => Math.floor(v / GRID_SIZE) * GRID_SIZE;
 
     class Glow {
       x = snap(Math.random() * cv.width);
@@ -65,7 +65,7 @@ export default function HeroGridGlow() {
         if (this.alpha < 1) this.alpha += 0.008;
       }
 
-      draw(c: CanvasRenderingContext2D) {
+      draw(c) {
         c.globalAlpha = this.alpha;
         const grad = c.createRadialGradient(
           this.x, this.y, 0,
@@ -81,7 +81,7 @@ export default function HeroGridGlow() {
       }
     }
 
-    let glows: Glow[] = [];
+    let glows = [];
 
     const drawGrid = () => {
       c2d.strokeStyle = GRID_LINE;

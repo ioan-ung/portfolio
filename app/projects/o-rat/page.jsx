@@ -1,8 +1,7 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { getRepo } from "@/lib/github";
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "O'Rat — Java 2D Game Built on Design Patterns | Ioan Ungureanu",
   description:
     "A three-level Java 2D puzzle game built to apply GoF design patterns in practice: Singleton, Flyweight and Abstract Factory, with MariaDB persistence. Gameplay GIFs and full source code.",

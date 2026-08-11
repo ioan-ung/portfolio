@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { IBM_Plex_Mono, Inter } from "next/font/google";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
@@ -17,7 +16,7 @@ const inter = Inter({
   variable: "--inter",
 });
 
-export const metadata: Metadata = {
+export const metadata = {
   metadataBase: new URL(site.url),
   title: {
     default: "Ioan Ungureanu — Computer Engineering Student | TUIASI, Iași",
@@ -27,11 +26,7 @@ export const metadata: Metadata = {
     "Computer engineering student at TUIASI building across the stack: a RISC-V processor in Verilog, a Java game built on design patterns, and an AI assistant on the Claude API. See the projects, read the code.",
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${plexMono.variable} ${inter.variable}`}>
       <body>

@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "Contact — Ioan Ungureanu",
   description:
     "Get in touch with Ioan Ungureanu — computer engineering student at TUIASI, Iași. Email, GitHub, LinkedIn and downloadable resume.",

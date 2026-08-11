@@ -1,9 +1,8 @@
-import type { Metadata } from "next";
 import ProjectCard from "@/components/ProjectCard";
 import { getRepo, getOtherRepos, formatUpdated } from "@/lib/github";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "Projects — Ioan Ungureanu | Java, Verilog, Node.js, AI",
   description:
     "Hardware and software projects by Ioan Ungureanu: a Java 2D game built on design patterns, an AI assistant on the Claude API, a RISC-V processor in Verilog, and a from-scratch RAG implementation.",
