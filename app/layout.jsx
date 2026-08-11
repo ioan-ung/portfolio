@@ -19,11 +19,11 @@ const inter = Inter({
 export const metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Ioan Ungureanu — Computer Engineering Student | TUIASI, Iași",
+    default: "Ioan Ungureanu — Full-Stack Web Developer | TUIASI, Iași",
     template: "%s",
   },
   description:
-    "Computer engineering student at TUIASI building across the stack: a RISC-V processor in Verilog, a Java game built on design patterns, and an AI assistant on the Claude API. See the projects, read the code.",
+    "Full-stack web developer building with Node.js, Express, React, Next.js and PostgreSQL. Computer engineering student at TUIASI with a DevOps mindset — Git, Vercel, Docker basics, and CI/CD concepts. See the projects, read the code.",
 };
 
 export default function RootLayout({ children }) {

@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-inner meta">
         <p>
-          {site.name} · Computer Engineering @ TUIASI, Iași
+          {site.name} · Full-Stack Web Developer · Computer Engineering @ TUIASI, Iași
         </p>
         <p>
           <a href={site.githubUrl}>GitHub</a> ·{" "}

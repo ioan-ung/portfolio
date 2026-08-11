@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 export const metadata = {
   title: "Contact — Ioan Ungureanu",
   description:
-    "Get in touch with Ioan Ungureanu — computer engineering student at TUIASI, Iași. Email, GitHub, LinkedIn and downloadable resume.",
+    "Get in touch with Ioan Ungureanu — full-stack web developer and computer engineering student at TUIASI, Iași. Email, GitHub, LinkedIn and downloadable resume.",
 };
 
 export default function Contact() {

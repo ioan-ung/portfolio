@@ -1,19 +1,18 @@
 import Link from "next/link";
-import HeroGridGlow from "@/components/HeroGridGlow";
 import ProjectCard from "@/components/ProjectCard";
 import { getRepo } from "@/lib/github";
 import { site } from "@/lib/site";
 
 export default async function Home() {
-  const [orat, api] = await Promise.all([
+  const [epic, leetcode, orat] = await Promise.all([
+    getRepo("EpicGames"),
+    getRepo("LeetCode-Solutions"),
     getRepo("elab-o-rat"),
-    getRepo("claude_api"),
   ]);
 
   return (
     <>
       <section className="hero">
-        <HeroGridGlow />
         <div className="container hero-content">
           <p className="prompt">
             <span className="host">ioan@tuiasi</span>:~$ whoami
@@ -21,9 +20,11 @@ export default async function Home() {
           </p>
           <h1>Ioan Ungureanu</h1>
           <p className="subhead">
-            Computer engineering student at TUIASI, Iași — comfortable on both
-            sides of the stack. I&apos;ve built a RISC-V processor in Verilog,
-            a 2D game in Java, and an AI assistant running on the Claude API.
+            Computer engineering student at TUIASI (III year), Iași — focused on
+            full-stack web development with a DevOps mindset. I build web apps
+            with Node.js, Express, PostgreSQL and React/Next.js, deploy on
+            Vercel, and I&apos;m comfortable with Git, Linux, and
+            containerization basics. Looking for my first web development role.
           </p>
           <div className="actions">
             <Link href="/projects" className="btn">
@@ -36,38 +37,18 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="container">
-        <h2>From logic gates to APIs</h2>
-        <p>
-          I&apos;m Ioan (Ungureanu Ioan, if you&apos;re searching
-          Romanian-style), a second-year Computer Engineering student at the
-          Faculty of Automatic Control and Computer Engineering, TUIASI.
-        </p>
-        <p>
-          What connects my projects is the level I work at: I like
-          understanding <em>why</em> systems behave the way they do, not just
-          which syntax makes them run. That&apos;s taken me from writing a
-          multicycle processor&apos;s control path in Verilog, to implementing
-          GoF design patterns in a Java game, to wiring an Express + PostgreSQL
-          backend to a large language model.
-        </p>
-        <p>
-          I&apos;m looking for an internship or junior role where that range is
-          useful — embedded, backend, or anywhere in between.
-        </p>
-      </section>
 
       <section className="container">
         <h2>Tech stack</h2>
         <dl className="skills">
-          <dt>languages</dt>
-          <dd>Java, C++, Python, Kotlin, SQL, Verilog</dd>
+          <dt>frontend</dt>
+          <dd>React, Next.js, HTML, CSS, JavaScript</dd>
           <dt>backend</dt>
-          <dd>Node.js, Express 5, PostgreSQL, JDBC</dd>
-          <dt>embedded &amp; hardware</dt>
-          <dd>bare-metal C++, S32K144 MCU, PID control, Vivado</dd>
-          <dt>web &amp; tools</dt>
-          <dd>Next.js, Vercel, Git, Claude API</dd>
+          <dd>Node.js, Java, Python</dd>
+          <dt>devops &amp; tools</dt>
+          <dd>Git, Vercel, Docker (basics), Linux, CI/CD concepts</dd>
+          <dt>also familiar with</dt>
+          <dd>C++, Kotlin, SQL, Verilog</dd>
         </dl>
       </section>
 
@@ -77,14 +58,21 @@ export default async function Home() {
         </h2>
         <div className="cards">
           <ProjectCard
-            title="Claudiu — AI Text Assistant"
-            stack="Node.js · Express 5 · PostgreSQL · Claude API · Vercel"
-            repo={api}
-            detailHref="/projects/ai-assistant"
-            liveUrl={site.demoUrl}
+            title="EpicGames — Game Shop Web App"
+            stack="React · Redux Toolkit · MUI · Stripe · REST API"
+            repo={epic}
           >
-            Full-stack AI assistant in Romanian: Express 5 + PostgreSQL
-            backend, Claude API, saved conversations, model switching.
+            Game shop web application built with React, Redux, Material UI,
+            and Stripe checkout integration for payments.
+          </ProjectCard>
+          <ProjectCard
+            title="LeetCode Solutions &amp; Algorithms"
+            stack="Python · Data Structures &amp; Algorithms · Problem Solving"
+            repo={leetcode}
+          >
+            Structured implementations and solutions for LeetCode algorithmic
+            challenges: dynamic programming, binary search, two pointers,
+            trees, and graph traversals.
           </ProjectCard>
           <ProjectCard
             title="O'Rat — Java 2D Puzzle Game"
@@ -94,14 +82,6 @@ export default async function Home() {
           >
             Three-level puzzle game built on GoF design patterns, with gameplay
             GIFs to prove it.
-          </ProjectCard>
-          <ProjectCard
-            title="Multicycle RISC-V Processor"
-            stack="Verilog · Vivado · RISC-V ISA"
-            detailHref="/projects#risc-v"
-          >
-            A working processor in Verilog: FSM control path, datapath, custom
-            instructions.
           </ProjectCard>
         </div>
         <p style={{ marginTop: 24, textAlign: "center" }}>
@@ -113,3 +93,4 @@ export default async function Home() {
     </>
   );
 }
+
