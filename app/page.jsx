@@ -61,6 +61,7 @@ export default async function Home() {
             title="EpicGames — Game Shop Web App"
             stack="React · Redux Toolkit · MUI · Stripe · REST API"
             repo={epic}
+            detailHref="/projects/epic-games"
           >
             Game shop web application built with React, Redux, Material UI,
             and Stripe checkout integration for payments.

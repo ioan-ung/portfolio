@@ -4,6 +4,7 @@ export default function sitemap() {
   return [
     "",
     "/projects",
+    "/projects/epic-games",
     "/projects/o-rat",
     "/projects/ai-assistant",
     "/contact",
