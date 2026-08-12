@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { getRepo } from "@/lib/github";
 import { site } from "@/lib/site";
 
@@ -21,6 +22,30 @@ export default async function EpicGames() {
         with a React frontend and a Django backend. Browse games, view
         details, sign in, track preferences, and check out with Stripe.
       </p>
+
+      <section className="screenshots" style={{ marginTop: 32 }}>
+        <Image
+          src="/epicgames-screenshot-1.png"
+          alt="EpicGames app — homepage showing the game listing"
+          width={1709}
+          height={817}
+          style={{ width: "100%", height: "auto", borderRadius: 12 }}
+          priority
+        />
+        <Image
+          src="/epicgames-screenshot-2.png"
+          alt="EpicGames app — game detail and authentication view"
+          width={530}
+          height={904}
+          style={{
+            width: "100%",
+            maxWidth: 420,
+            height: "auto",
+            borderRadius: 12,
+            marginTop: 24,
+          }}
+        />
+      </section>
 
       <section style={{ marginTop: 48 }}>
         <h2>What it does</h2>
